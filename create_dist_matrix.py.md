@@ -9,4 +9,4 @@ Parameters:
 * world_name
 ***
 
-Wyznacza odległości między punktami, w których robot poszukuje przedmiotów i zapisuje je w bazie danych.
+Wyznacza przybliżone odległości między punktami, w których robot poszukuje przedmiotów i zapisuje je w bazie danych.

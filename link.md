@@ -1,1 +1,0 @@
-[to home text](https://github.com/DudekPL/tiago/wiki)

@@ -1,1 +1,1 @@
-sd
+[home](https://github.com/DudekPL/tiago/wiki)

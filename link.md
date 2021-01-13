@@ -1,1 +1,1 @@
-[to home text](github.com/DudekPL/tiago/wiki)
+[to home text](https://github.com/DudekPL/tiago/wiki)

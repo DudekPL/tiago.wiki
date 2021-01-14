@@ -1,0 +1,1 @@
+Uruchamia skrypt base_access.py oraz RViz z załadowanymi ustawieniami wystarczającymi do wygodnego zaznaczania punktów.

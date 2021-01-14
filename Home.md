@@ -1,3 +1,6 @@
+
+Projekt realizowany na ubuntu 18.04 i ROS-melodic
+***
 Instalacja
 1. Instalacja oprogramowania od pal-robotics zgodnie z [instrukcją](http://wiki.ros.org/Robots/TIAGo/Tutorials/Installation/TiagoSimulation)
 2. W konsoli: `source <path_to: tiago_public_ws>/devel/setup.bash`

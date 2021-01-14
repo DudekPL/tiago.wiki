@@ -1,1 +1,26 @@
-[home](https://github.com/DudekPL/tiago/wiki)
+* explore
+* items_locating
+  * scripts
+    * [find_object.py](https://github.com/DudekPL/tiago/wiki/find_object.py)
+* mapping
+  * scripts
+    * [map_saver.py](https://github.com/DudekPL/tiago/wiki/map_saver.py)
+  * launch
+    * [mapping.launch](https://github.com/DudekPL/tiago/wiki/mapping.launch)
+* my_simulation
+  * scripts
+    * [spawn.py](https://github.com/DudekPL/tiago/wiki/spawn.py)
+  * launch
+    * [my_simulation.launch](https://github.com/DudekPL/tiago/wiki/my_simulation.launch)
+* path_finding
+  * scripts
+    * [create_dist_matrix.py](https://github.com/DudekPL/tiago/wiki/create_dist_matrix.py)
+    * [pickup_objects.py](https://github.com/DudekPL/tiago/wiki/pickup_objects.py)
+  * launch
+    * [calc_distances.launch](https://github.com/DudekPL/tiago/wiki/calc_distances.launch)
+    * [pickup.launch](https://github.com/DudekPL/tiago/wiki/pickup.launch)
+* pointer
+  * scripts
+    * [base_access.py](https://github.com/DudekPL/tiago/wiki/base_access.py)
+  * launch
+    * [pointer.launch](https://github.com/DudekPL/tiago/wiki/pointer.launch)

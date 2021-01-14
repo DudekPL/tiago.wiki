@@ -1,4 +1,4 @@
-* [explore]()
+* [explore](https://github.com/DudekPL/tiago/wiki/explore)
 * items_locating
   * scripts
     * [find_object.py](https://github.com/DudekPL/tiago/wiki/find_object.py)

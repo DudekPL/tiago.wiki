@@ -1,1 +1,1 @@
-asd
+Paczka dostępna na [github](https://github.com/hrnr/m-explore/tree/melodic-devel) i opisana na [wiki.ros.org](http://wiki.ros.org/explore_lite)

@@ -3,4 +3,4 @@ Args:
 * gzpose
 
 ***
-Uruchamia symulację oraz rozpoczyna procedurę tworzenia mapy środowiska. 
+Uruchamia symulację świata _world_ oraz rozpoczyna procedurę tworzenia mapy środowiska. 

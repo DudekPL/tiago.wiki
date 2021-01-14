@@ -1,7 +1,9 @@
 Instalacja
 1. Instalacja oprogramowania od pal-robotics zgodnie z [instrukcją](http://wiki.ros.org/Robots/TIAGo/Tutorials/Installation/TiagoSimulation)
 2. W konsoli: `source <path_to: tiago_public_ws>/devel/setup.bash`
-3. W konsoli (będąc w katalogu głównym main_ws): `catkin build`
+3. Stwórz nowy workspace
+4. Skopiuj zawartość repozytorium do katalogu /src
+5. W konsoli (będąc w katalogu głównym nowego workspacu): `catkin build`
 
 ***
 Workflow:
